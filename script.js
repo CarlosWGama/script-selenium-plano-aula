@@ -2,7 +2,7 @@
 
 import { By } from 'selenium-webdriver'  //ES Module
 import { Options, Driver } from "selenium-webdriver/chrome.js";
-import { LP1, LBD, IA, SM, LP6, PP } from './modelos/index.js'
+import { LP1, LP4, LBD, IA, SM, LP6, PP } from './modelos/index.js'
 
 //PASSOS
 //PASSO 1 - RODE O SCRIPT
@@ -15,13 +15,15 @@ async function teste() {
 
     // ============ Configurações ==================== ///
     //Aulas
-    const planos = LP6;
+    const planos = LP4;
     // --------------------------------------------------------------------------------------
     // =================== SCRIPT AUTOMAÇÃO ======================= //
     //new Builder().forBrowser().build() = Cria uma conexão com o navegador
+    console.log('CONECTANDO COM O BROWSER');
     const options = new Options();
     options.debuggerAddress("127.0.0.1:9111")
     const driver = Driver.createSession(options)
+    console.log('BROWSER CONECTADO');
     
     // ============ BUSCA O FILTRO
     console.log('ABRINDO CAMPOS');
