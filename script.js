@@ -15,7 +15,7 @@ async function teste() {
 
     // ============ Configurações ==================== ///
     //Aulas
-    const planos = LP4;
+    const planos = LP1;
     // --------------------------------------------------------------------------------------
     // =================== SCRIPT AUTOMAÇÃO ======================= //
     //new Builder().forBrowser().build() = Cria uma conexão com o navegador
@@ -25,28 +25,33 @@ async function teste() {
     const driver = Driver.createSession(options)
     console.log('BROWSER CONECTADO');
     
-    // ============ BUSCA O FILTRO
+    // ============ CLICA NO BOTÃO DE EDITAR
     console.log('ABRINDO CAMPOS');
     //Abre o botão de fitlro
-    let camposAbrir = await driver.findElements(By.className('mat-expansion-indicator'));
-    console.log('TOTAL AULAS: ', camposAbrir.length);
-    for(let i =  camposAbrir.length-1; i >= 0; i--) {
-        await camposAbrir[i].click();
-        await driver.manage().setTimeouts({ implicit: 2000 });
-        console.log(`${i+1} - OK`)
-    }
-
-    console.log('INSERINDO DADOS');
-    let idCampo = 2;
-    //Cada dia de aula representa 2 aulas
-    for (let i = 0; i < (planos.length * 2); i++) {
+    let btnEditar = await driver.findElements(By.className('po-table-single-action po-clickable ng-star-inserted'));
+    console.log(btnEditar);
+    console.log('TOTAL AULAS: ', btnEditar.length);
+    for(let i = 0; i < btnEditar.length; i++) {
+        console.log('A');
+        console.log(btnEditar[i]);
+        await btnEditar[i].click();
         
-        const campoPrevisto = await driver.findElement(By.xpath(`//*[@id="cdk-accordion-child-${idCampo}"]/div/div[2]/div[1]/po-textarea/po-field-container/div/div[2]/textarea`));
-        const campoRealizado = await driver.findElement(By.xpath(`//*[@id="cdk-accordion-child-${idCampo}"]/div/div[2]/div[3]/po-textarea/po-field-container/div/div[2]/textarea`));
+        await driver.manage().setTimeouts({ implicit: 2000 });
+        
+        console.log(`ABRIU AULA ${i+1} - OK`)
+        
+        
+        const campoPrevisto = await driver.findElement(By.xpath(`/html/body/app-root/ng-component/div/edu-lesson-plan/edu-lesson-plan-edit/po-modal/div/div[2]/div/div/div[2]/form/div[2]/div[1]/po-textarea/po-field-container/div/div[2]/textarea`));
+        const campoRealizado = await driver.findElement(By.xpath(`/html/body/app-root/ng-component/div/edu-lesson-plan/edu-lesson-plan-edit/po-modal/div/div[2]/div/div/div[2]/form/div[2]/div[3]/po-textarea/po-field-container/div/div[2]/textarea`));
         await campoPrevisto.sendKeys(planos[Math.floor(i/2)])
         await campoRealizado.sendKeys(planos[Math.floor(i/2)])
-        idCampo++;
-        console.log(`${Math.floor(i/2)+1} - ${(i%2)+1} - OK`)
+
+
+        const btnSalvar = await driver.findElement(By.xpath(`/html/body/app-root/ng-component/div/edu-lesson-plan/edu-lesson-plan-edit/po-modal/div/div[2]/div/div/po-modal-footer/div/po-button[2]/button`));
+        await btnSalvar.click();
+        console.log(`AULA ${Math.floor(i/2)+1} - ${(i%2)+1} - OK`)
+        await new Promise(resolve => setTimeout(resolve, 1000)); //Espera carregar a tela por 1 segundo (Se for pouco, aumentar)
+        btnEditar = await driver.findElements(By.className('po-table-single-action po-clickable ng-star-inserted')); //Atualiza as infomrações dos botões
     }
 
     console.log(' --- FIM --- ')
