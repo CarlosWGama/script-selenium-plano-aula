@@ -3,6 +3,7 @@
 import { By } from 'selenium-webdriver'  //ES Module
 import { Options, Driver } from "selenium-webdriver/chrome.js";
 import { LP1, LP4, LBD, IA, SM, LP6, PP } from './modelos/index.js'
+import  promptSync from 'prompt-sync';
 
 //PASSOS
 //PASSO 1 - RODE O SCRIPT
@@ -14,8 +15,34 @@ import { LP1, LP4, LBD, IA, SM, LP6, PP } from './modelos/index.js'
 async function teste() {
 
     // ============ Configurações ==================== ///
+    const prompt = promptSync();
+
+    console.log(`Disciplinas:
+        1 - Laboratório de Programação (LP1)
+        2 - Laboratório de Banco de Dados (LBD)
+        3 - Laboratório de Programação IV (LP4)
+        4 - Inteligência Artificial (IA)
+        5 - Sistemas Multmidias (SM)
+        6 - Mobile (LP6)
+        7 - Padrões de Projetos (PP)
+    `)
+    const input = prompt('Digite o valor da disciplina: ')
+    
     //Aulas
-    const planos = LP1;
+    let planos;
+    switch(input) {
+        case '1':  planos = LP1; break;
+        case '2':  planos = LBD; break;
+        case '3':  planos = LP4; break;
+        case '4':  planos = IA; break;
+        case '5':  planos = SM; break;
+        case '6':  planos = LP6; break;
+        case '7':  planos = PP; break;
+        default:
+                console.log('Valor inválido');
+                process.abort();
+    }
+
     // --------------------------------------------------------------------------------------
     // =================== SCRIPT AUTOMAÇÃO ======================= //
     //new Builder().forBrowser().build() = Cria uma conexão com o navegador
@@ -29,11 +56,9 @@ async function teste() {
     console.log('ABRINDO CAMPOS');
     //Abre o botão de fitlro
     let btnEditar = await driver.findElements(By.className('po-table-single-action po-clickable ng-star-inserted'));
-    console.log(btnEditar);
+    //console.log(btnEditar);
     console.log('TOTAL AULAS: ', btnEditar.length);
     for(let i = 0; i < btnEditar.length; i++) {
-        console.log('A');
-        console.log(btnEditar[i]);
         await btnEditar[i].click();
         
         await driver.manage().setTimeouts({ implicit: 2000 });
@@ -50,7 +75,7 @@ async function teste() {
         const btnSalvar = await driver.findElement(By.xpath(`/html/body/app-root/ng-component/div/edu-lesson-plan/edu-lesson-plan-edit/po-modal/div/div[2]/div/div/po-modal-footer/div/po-button[2]/button`));
         await btnSalvar.click();
         console.log(`AULA ${Math.floor(i/2)+1} - ${(i%2)+1} - OK`)
-        await new Promise(resolve => setTimeout(resolve, 1000)); //Espera carregar a tela por 1 segundo (Se for pouco, aumentar)
+        await new Promise(resolve => setTimeout(resolve, 2000)); //Espera carregar a tela por 1 segundo (Se for pouco, aumentar)
         btnEditar = await driver.findElements(By.className('po-table-single-action po-clickable ng-star-inserted')); //Atualiza as infomrações dos botões
     }
 
