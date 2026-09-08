@@ -20,10 +20,10 @@ chrome.exe --remote-debugging-port=9111 --user-data-dir="C:/teste-profile-remove
 
 <img src="./doc/aulas.jpg"  />
 
-5 - Altere o script.js adicionando no vetor seus planos de aula
+5 - (Opcional) Caso precise adicionar alguma disciplina, adicione no arquivo modelos/index.js
 
 ```js
-const planos = [
+export const NOME_DISCIPLINA = [
     'A', // 1
     'B', // 2
     'C', // 3
@@ -31,7 +31,35 @@ const planos = [
     'E' // 5
 ]   
 ```
-- Ou, crie um modelo separado e apenas o importe
+- O importe no arquivo script.js e adicione nas opções:
+
+```js
+console.log(`Disciplinas:
+    1 - Laboratório de Programação (LP1)
+    2 - Laboratório de Banco de Dados (LBD)
+    3 - Laboratório de Programação IV (LP4)
+    4 - Inteligência Artificial (IA)
+    5 - Sistemas Multmidias (SM)
+    6 - Mobile (LP6)
+    7 - Padrões de Projetos (PP)
+`)
+const input = prompt('Digite o valor da disciplina: ')
+
+//Aulas
+let planos;
+switch(input) {
+    case '1':  planos = LP1; break;
+    case '2':  planos = LBD; break;
+    case '3':  planos = LP4; break;
+    case '4':  planos = IA; break;
+    case '5':  planos = SM; break;
+    case '6':  planos = LP6; break;
+    case '7':  planos = PP; break;
+    default:
+            console.log('Valor inválido');
+            process.abort();
+}
+```
 
 ```js
 import { LP1, BD, MOBILE, PP } from 'modelos'

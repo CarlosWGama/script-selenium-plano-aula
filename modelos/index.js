@@ -86,6 +86,30 @@ export const LBD = [
     '40 - Entrega de nota'
 ]
 
+//PRÁTICAS EXTENSIONISTAS CURRICULARES IV
+export const PEC4 = [
+    '01 - Introdução a PEC',
+    '02 - Divulgação do Projeto',
+    '03 - Seleção do Cliente ',
+    '04 - Entrevista com o Cliente',
+    '05 - Criação do Relatório da Entrevista',
+    '06 - Prova I',
+    '07 - Aula - Programação Assistida por IA',
+    '08 - Aula - SDD para construção de Landing Page',
+    '09 - Desenvolvendo Landing Page ',
+    '10 - Desenvolvendo Landing Page',
+    '11 - Desenvolvendo Landing Page',
+    '12 - PROVA II',
+    '13 - Aula - Disponibilizando site online',
+    '14 - Aula - Disponibilizando site online',
+    '15 - Melhorias do Projeto',
+    '16 - Melhorias do Projeto ',
+    '17 - Entrega ao Cliente',
+    '18 - Entrega ao Cliente',
+    '19 - Prova III',
+    '20 - Entrega das notas',
+]
+
 //INTELIGENCIA ARTIFICIAL
 export const IA = [
     '01 - Introdução',
