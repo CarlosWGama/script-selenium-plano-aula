@@ -42,6 +42,366 @@ export const LP1 = [
     '40 - Entrega de Notas e Tirar Duvidas'
 ];
 
+//BASES CIENTIFICAS 1
+export const BC1 = [
+    '01 - Pesquisas - Considerações preliminares',
+    '02 - Pesquisas - Considerações preliminares ',
+    '03 - Pesquisas - Considerações preliminares ',
+    '04 - Técnicas de pesquisa',
+    '05 - Técnicas de pesquisa',
+    '06 - Técnicas de pesquisa',
+    '07 - Prova',
+    '08 - Estratégicas Metodológicas em Pesquisa',
+    '09 - Estratégicas Metodológicas em Pesquisa',
+    '10 - Estratégicas Metodológicas em Pesquisa',
+    '11 - Leitura, interpretação e análise de texto cientifico',
+    '12 - Leitura, interpretação e análise de texto cientifico',
+    '13 - Prova',
+    '14 - Ética na Pesquisa',
+    '15 - Ética na Pesquisa',
+    '16 - Ética na Pesquisa',
+    '17 - Uma atitude ética no tocante ao desenvolvimento de pesquisa',
+    '18 - Uma atitude ética no tocante ao desenvolvimento de pesquisa',
+    '19 - Uma atitude ética no tocante ao desenvolvimento de pesquisa',
+    '20 - Prova'
+];
+
+//INGLÊS
+export const ING = [
+    '01 - Para que serve o inglês',
+    '02 - Para que serve o inglês',
+    '03 - Para que serve o inglês',
+    '04 - Introdução a leitura interpretativa',
+    '05 - Introdução a leitura interpretativa',
+    '06 - Introdução a leitura interpretativa',
+    '07 - Prova',
+    '08 - Deduzindo o significado da palavra',
+    '09 - Deduzindo o significado da palavra',
+    '10 - Deduzindo o significado da palavra',
+    '11 - Revisão Gramática I',
+    '12 - Revisão Gramática I',
+    '13 - Prova',
+    '14 - Ténica de Scanning',
+    '15 - Ténica de Scanning',
+    '16 - Ténica de Scanning',
+    '17 - Técnica de Skimming',
+    '18 - Técnica de Skimming',
+    '19 - Técnica de Skimming',
+    '20 - Prova'
+];
+
+//PRINCIPIOS DE SI
+export const PSI = [
+    '01 - Introdução aos Sistemas de Informação',
+    '02 - Introdução aos Sistemas de Informação',
+    '03 - Introdução aos Sistemas de Informação',
+    '04 - A evolução dos Sistemas de Informação',
+    '05 - A evolução dos Sistemas de Informação',
+    '06 - A evolução dos Sistemas de Informação',
+    '07 - Atividades',
+    '08 - Infraestrutura em TI',
+    '09 - Infraestrutura em TI',
+    '10 - Infraestrutura em TI',
+    '11 - Sistemas CRM',
+    '12 - Sistemas CRM',
+    '13 - Atividades',
+    '14 - Sistemas ERP',
+    '15 - Sistemas ERP',
+    '16 - Sistemas ERP',
+    '17 - Sistemas Especialistas',
+    '18 - Sistemas Especialistas',
+    '19 - Sistemas Especialistas',
+    '20 - Atividades',
+];
+
+//BASES CIENTIFICAS 2
+export const BC2 = [
+    '01 - Informação e Conhecimento',
+    '02 - Informação e Conhecimento',
+    '03 - Informação e Conhecimento',
+    '04 - Aquisição do Conhecimento',
+    '05 - Aquisição do Conhecimento',
+    '06 - Atividades',
+    '07 - Introdução ao Método de Pesquisa',
+    '08 - Introdução ao Método de Pesquisa',
+    '09 - Introdução ao Método de Pesquisa',
+    '10 - Métodos Cientificos',
+    '11 - Métodos Cientificos',
+    '12 - Atividades',
+    '13 - Normas da ABNT',
+    '14 - Normas da ABNT',
+    '15 - Normas da ABNT',
+    '16 - Planejamento e projetos de pesquisa',
+    '17 - Planejamento e projetos de pesquisa',
+    '18 - Planejamento e projetos de pesquisa',
+    '19 - Atividades',
+    '20 - Feedback'
+];
+
+//LIBRAS
+export const LIB = [
+    '01 - Comunidade, Cultura e Identidade Surda',
+    '02 - Comunidade, Cultura e Identidade Surda',
+    '03 - Comunidade, Cultura e Identidade Surda',
+    '04 - História da Educação do Surdo',
+    '05 - História da Educação do Surdo',
+    '06 - História da Educação do Surdo',
+    '07 - Atividades',
+    '08 - Surdez: conceitos, causas e política',
+    '09 - Surdez: conceitos, causas e política',
+    '10 - Surdez: conceitos, causas e política',
+    '11 - Lingua Brasileira de Sinais',
+    '12 - Lingua Brasileira de Sinais',
+    '13 - Lingua Brasileira de Sinais',
+    '14 - Atividades',
+    '15 - Politicas de Prevenção',
+    '16 - Politicas de Prevenção',
+    '17 - Politicas de Prevenção',
+    '18 - Políticas de Inclusão',
+    '19 - Políticas de Inclusão',
+    '20 - Atividades'
+];
+
+//GESTÃO, LIDERANÇA, EMPREENDEDORISMO E EMPREGABILIDADE
+export const GLEE = [
+    '01 - A Organização I',
+    '02 - A Organização I',
+    '03 - A Organização I',
+    '04 - Organização, sistemas e métodos',
+    '05 - Organização, sistemas e métodos',
+    '06 - Organização, sistemas e métodos',
+    '07 - Atividades',
+    '08 - Liderança',
+    '09 - Liderança',
+    '10 - Liderança',
+    '11 - Liderança ',
+    '12 - Liderança ',
+    '13 - Liderança ',
+    '14 - Atividades',
+    '15 - Processo de Gestão',
+    '16 - Processo de Gestão',
+    '17 - Processo de Gestão',
+    '18 - Indicadores de desempenho de negócios',
+    '19 - Indicadores de desempenho de negócios',
+    '20 - Atividades'
+];
+
+//Inovação, Tecnologia e Criatividade
+export const ITC = [
+    '01 - Inovação nos diferentes setores do mercado',
+    '02 - Inovação nos diferentes setores do mercado',
+    '03 - Inovação nos diferentes setores do mercado',
+    '04 - Open Innovation',
+    '05 - Open Innovation',
+    '06 - Open Innovation',
+    '07 - Atividades',
+    '08 - Estratégicas tecnológicas e formas de acesso a tecnologia',
+    '09 - Estratégicas tecnológicas e formas de acesso a tecnologia',
+    '10 - Estratégicas tecnológicas e formas de acesso a tecnologia',
+    '11 - Introdução a Engenharia do Conhecimento',
+    '12 - Introdução a Engenharia do Conhecimento',
+    '13 - Introdução a Engenharia do Conhecimento',
+    '14 - Atividades',
+    '15 - Inteligência Competitiva',
+    '16 - Inteligência Competitiva',
+    '17 - Inteligência Competitiva',
+    '18 - Lei de propriedade Industrial',
+    '19 - Lei de propriedade Industrial',
+    '20 - Atividades'
+];
+
+//GERÊNCIA DE REDES DE COMPUTADORES
+export const GRC = [
+    '01 - Gerência de Redes',
+    '02 - Gerência de Redes',
+    '03 - Gerência de Redes',
+    '04 - Arquitetura de gerenciamento de redes de computadores',
+    '05 - Arquitetura de gerenciamento de redes de computadores',
+    '06 - Arquitetura de gerenciamento de redes de computadores',
+    '07 - Atividades',
+    '08 - Gerenciamento de Redes: SNMP',
+    '09 - Gerenciamento de Redes: SNMP',
+    '10 - Gerenciamento de Redes: SNMP',
+    '11 - Gerenciamento remoto (RMON) de redes',
+    '12 - Gerenciamento remoto (RMON) de redes',
+    '13 - Gerenciamento remoto (RMON) de redes',
+    '14 - Atividades',
+    '15 - Gerenciamento de segurança em redes',
+    '16 - Gerenciamento de segurança em redes',
+    '17 - Gerenciamento de segurança em redes',
+    '18 - Ferramentas de Gerência de Redes',
+    '19 - Ferramentas de Gerência de Redes',
+    '20 - Atividades'
+];
+
+//GESTÃO DE PROJETOS I (GP1)
+export const GP1 = [
+    '01 - Desenvolvimento de um plano de projeto',
+    '02 - Desenvolvimento de um plano de projeto',
+    '03 - Desenvolvimento de um plano de projeto',
+    '04 - Desenvolvimento de um plano de projeto',
+    '05 - Desenvolvimento de um plano de projeto',
+    '06 - Desenvolvimento de um plano de projeto',
+    '07 - Atividades',
+    '08 - Gerenciamento de aquisição de projetos',
+    '09 - Gerenciamento de aquisição de projetos',
+    '10 - Gerenciamento de aquisição de projetos',
+    '11 - Gerenciamento de riscos',
+    '12 - Gerenciamento de riscos',
+    '13 - Gerenciamento de riscos',
+    '14 - Atividades',
+    '15 - Gerenciamento de custos',
+    '16 - Gerenciamento de custos',
+    '17 - Gerenciamento de custos',
+    '18 - Recursos e Custos',
+    '19 - Recursos e Custos',
+    '20 - Atividades'
+];
+
+//GESTÃO ESTRATÉGICA ORGANIZACIONAL (GEO)
+export const GEO = [
+    '01 - Etapas do planejamento estratégico',
+    '02 - Etapas do planejamento estratégico',
+    '03 - Etapas do planejamento estratégico',
+    '04 - Planejamento estratégicos',
+    '05 - Planejamento estratégicos',
+    '06 - Planejamento estratégicos',
+    '07 - Atividades',
+    '08 - Objetivos Estratégicos',
+    '09 - Objetivos Estratégicos',
+    '10 - Objetivos Estratégicos',
+    '11 - Políticas e estratégias empresarial',
+    '12 - Políticas e estratégias empresarial',
+    '13 - Políticas e estratégias empresarial',
+    '14 - Atividades',
+    '15 - Implementação e controle de estratégia',
+    '16 - Implementação e controle de estratégia',
+    '17 - Implementação e controle de estratégia',
+    '18 - Formulação da estratégia competitiva',
+    '19 - Formulação da estratégia competitiva',
+    '20 - Atividades'
+];
+
+//PROJETOS DE PESQUISA EM INFORMÁTICA (PPI)
+export const PPI = [
+    '01 - Contextualização de pesquisa',
+    '02 - Contextualização de pesquisa',
+    '03 - Tipos de Pesquisa',
+    '04 - Tipos de Pesquisa',
+    '05 - Planejamento e projeto de pesquisa',
+    '06 - Planejamento e projeto de pesquisa',
+    '07 - Atividades',
+    '08 - Hipóteses de pesquisa',
+    '09 - Hipóteses de pesquisa',
+    '10 - Referência Gráfica e textuais',
+    '11 - Referência Gráfica e textuais',
+    '12 - Fundamentação teórica',
+    '13 - Fundamentação teórica',
+    '14 - Atividades',
+    '15 - Introdução ao Método de Pequisa',
+    '16 - Introdução ao Método de Pequisa',
+    '17 - Citações Diretas e Indiretas',
+    '18 - Citações Diretas e Indiretas',
+    '19 - Métodos de Levantamentos e de Estudo',
+    '20 - Ativididades'
+];
+
+//TÓPICOS ESPECIAIS EM SISTEMAS DE INFORMAÇÃO I (TESI1)
+export const TESI1 = [
+    '01 - Introdução aos Testes de Software',
+    '02 - Introdução aos Testes de Software',
+    '03 - Tipos de Testes',
+    '04 - Tipos de Testes',
+    '05 - Verificação, Validação e Teste (VVT)',
+    '06 - Verificação, Validação e Teste (VVT)',
+    '07 - Atividades',
+    '08 - Testes Unitários',
+    '09 - Testes Unitários',
+    '10 - Tabelas de Decisão e Testes',
+    '11 - Tabelas de Decisão e Testes',
+    '12 - Ferramentas de Teste',
+    '13 - Ferramentas de Teste',
+    '14 - Atividades',
+    '15 - Test-Driven Development',
+    '16 - Test-Driven Development',
+    '17 - Test-Driven Development',
+    '18 - Introdução a DevOps',
+    '19 - Introdução a DevOps',
+    '20 - Atividades'
+];
+
+//TÓPICOS ESPECIAIS EM SISTEMAS DE INFORMAÇÃO II (TESI2)
+export const TESI2 = [
+    '01 - Governança de TI',
+    '02 - Governança de TI',
+    '03 - Governança de TI',
+    '04 - ITIL',
+    '05 - ITIL',
+    '06 - ITIL',
+    '07 - Atividades',
+    '08 - Regulamentação da Governança de TI',
+    '09 - Regulamentação da Governança de TI',
+    '10 - Regulamentação da Governança de TI',
+    '11 - COBIT',
+    '12 - COBIT',
+    '13 - COBIT',
+    '14 - Atividades',
+    '15 - Alinhar as Decisões de TI',
+    '16 - Alinhar as Decisões de TI',    
+    '17 - Alinhar as Decisões de TI',
+    '18 - Fatores Motivadores de Governança de TI',
+    '19 - Fatores Motivadores de Governança de TI',
+    '20 - Atividades'
+];
+
+//GESTÃO DE PROJETOS II (GP2)
+export const GP2 = [
+    '01 - Integração de Práticas ageis',
+    '02 - Integração de Práticas ageis',
+    '03 - Integração de Práticas ageis',
+    '04 - Métodos ageis',
+    '05 - Métodos ageis',
+    '06 - Métodos ageis',
+    '07 - Atividades',
+    '08 - Métodos Ageis',
+    '09 - Métodos Ageis',
+    '10 - Métodos Ageis',
+    '11 - Scrum',
+    '12 - Scrum',
+    '13 - Scrum',
+    '14 - Atividades',
+    '15 - Sprint',
+    '16 - Sprint', 
+    '17 - Sprint',
+    '18 - Métodos Ageis de Desenvolvimento',
+    '19 - Métodos Ageis de Desenvolvimento ',
+    '20 - Atividades'
+];
+
+//MÉTODOLOGIA DE DESENVOLVIMENTO DE SOFTWARE (MDS)
+export const MDS = [
+    '01 - Modelos Tradicionais vs ágeis',
+    '02 - Modelos Tradicionais vs ágeis',
+    '03 - Modelos Tradicionais vs ágeis',
+    '04 - Manifesto Ágil',
+    '05 - Manifesto Ágil',
+    '06 - Manifesto Ágil',
+    '07 - Atividades',
+    '08 - Scrum',
+    '09 - Scrum',
+    '10 - Scrum',
+    '11 - Scrum',
+    '12 - Scrum',
+    '13 - Scrum',
+    '14 - Atividades',
+    '16 - Introdução ao Método XP',
+    '15 - Introdução ao Método XP',
+    '17 - Introdução ao Método XP',
+    '18 - Histórias do Usuário',
+    '19 - Histórias do Usuário',
+    '20 - Atividades'
+];
+
 //LABORATÓRIO DE BANCO DE DADOS
 export const LBD = [
     '01 - Oracle - Introdução',
